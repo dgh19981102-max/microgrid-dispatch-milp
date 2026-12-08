@@ -4,6 +4,7 @@
 tariff (PG&E B-19), with a solver-agnostic Pyomo model, rolling-horizon MPC and a controlled
 comparison of how to handle forecast uncertainty.**
 
+[![CI](https://github.com/dgh19981102-max/microgrid-dispatch-milp/actions/workflows/ci.yml/badge.svg)](https://github.com/dgh19981102-max/microgrid-dispatch-milp/actions/workflows/ci.yml) ·
 [Showcase page](https://dgh19981102-max.github.io/microgrid-dispatch-milp/) ·
 [Full results](results/summary/RESULTS.md) · [中文说明](README_zh.md) ·
 [学习指南 (Chinese learning guide)](LEARNING_GUIDE_zh.md)
