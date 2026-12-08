@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this Pyomo MILP/MPC dispatch framework or demand-charge benchmark, please cite it as below."
+title: "Battery Dispatch Under Demand Charges: Solver-Agnostic MILP, Stochastic MPC and Forecast-Error Analysis"
+type: software
+authors:
+  - name: "dgh19981102-max"
+repository-code: "https://github.com/dgh19981102-max/microgrid-dispatch-milp"
+url: "https://dgh19981102-max.github.io/microgrid-dispatch-milp/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - microgrid
+  - energy-storage
+  - milp
+  - model-predictive-control
+  - demand-charges
+  - pyomo
